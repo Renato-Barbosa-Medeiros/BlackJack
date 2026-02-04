@@ -1,0 +1,32 @@
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+    background-color: rgb(33, 136, 33);
+    text-align: center;
+    color: white;
+}
+
+h1 {
+    color: goldenrod;
+}
+
+#message-el {
+    font-style: italic;
+}
+
+button {
+    font-weight: bolder;
+    color: #016f32;
+    width: 130px;
+    height: 25px;
+    background: goldenrod;
+    border: none;
+    border-radius: 2px;
+    margin: 2px auto;
+    display: block;
+}
+
+
+
+
+
